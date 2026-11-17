@@ -17,6 +17,9 @@ dist/
 *.spec
 installer.nsi
 FILE_LIST.nsh
+UNINSTALL_FILE_LIST.nsh
+.shl-datefix-*/
+/tools/date_text_fix/shl-locale-datefix.jar
 
 # IDE / editor
 .vscode/.ropeproject/
@@ -37,6 +40,12 @@ quicklaunch_*.jar
 quicklaunch_*/
 _quicklaunch_*.jar
 extra_mods_path.txt
+quicklaunch_*.jar.sha256
+*.jar.vanilla
+*.modloader-stage
+logs/
+savegames/
+experimental_runtime.json
 
 # Other
 *.patch
